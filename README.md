@@ -1,3 +1,5 @@
+
+
 # garbage-maker
 
 ![GitHub](https://img.shields.io/github/license/CosmoLau/garbage-maker) ![NPM Version](https://img.shields.io/npm/v/garbage-maker)
@@ -15,7 +17,7 @@
 
 ## 快速使用
 
-> 本项目需要安装 [Node](https://nodejs.org/) 环境。
+> 本项目需要安装 [Node](https://nodejs.org/) 环境（`>=18.0.0`）。
 
 使用你喜欢的包管理器全局安装 `garbage-maker`：
 
@@ -109,7 +111,7 @@ garbage-maker add [绝对路径] --ratio 50
 
 [爱发电主页](https://www.ifdian.net/a/CosmoLau?utm_source=copylink&utm_medium=link)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z31TPDA1)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z0Z31TPDA1)
 
 ## LICENSE
 
